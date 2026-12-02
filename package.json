@@ -1,0 +1,16 @@
+{
+  "name": "pointwise-delivery-chain",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "本地 HTTP 中间件链：首段路由判定 + 流式透传 / 临时文件重放两种后置投递 + 带原因的重试策略与端到端验证",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "serve": "node bin/serve.js",
+    "client": "node bin/client.js",
+    "verify": "node scripts/verify.mjs"
+  },
+  "license": "MIT"
+}
